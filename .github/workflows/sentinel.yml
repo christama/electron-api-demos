@@ -1,4 +1,4 @@
-name: Generate Sentinel Report
+name: Generate Sentinel Report 
 
 on:
   repository_dispatch:
